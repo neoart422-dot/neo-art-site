@@ -413,7 +413,7 @@ pages.push({ url: '/exhibitions/', title: '세계명화 기획전', description:
 ${contactBlock(rel, true)}
 ` });
 
-pages.push({ url: '/stores/', title: '직영매장 안내', description: '세계명화 액자와 아트상품을 직접 보고 살 수 있는 직영매장. 갤러리네오·카페네오(킨텍스 제2전시장), 갤러리오라(시흥하늘휴게소), 아트샵 오라 킨텍스·김해공항·해운대 엑스더스카이점 위치 안내.', jsonld: orgLd(true), body: (rel) => `
+pages.push({ url: '/stores/', title: '직영매장 안내', description: '세계명화 액자와 아트상품을 직접 보고 살 수 있는 직영매장. 갤러리네오·카페네오(킨텍스 제2전시장), 갤러리오라(시흥하늘휴게소), 아트샵 오라 김해공항·해운대 엑스더스카이점 위치 안내.', jsonld: orgLd(true), body: (rel) => `
 <section class="pagehead"><div class="wrap"><p class="eyebrow">직영매장 안내</p><h1>직영 매장 ${stores.length}곳</h1><p>갤러리네오·카페네오, 갤러리오라, 아트샵 오라는 모두 ㈜네오아트플래닝이 직접 운영하는 매장입니다. 명화 레플리카와 아트굿즈를 가까이에서 보고 고르실 수 있습니다.</p></div></section>
 <section class="section"><div class="wrap storelist">
   ${stores.map((s, i) => `<article class="store" id="store-${i + 1}">

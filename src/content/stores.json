@@ -31,21 +31,6 @@
       "map": "https://map.naver.com/p/search/시흥하늘휴게소"
     },
     {
-      "name": "아트샵 오라 킨텍스점",
-      "type": "아트샵",
-      "region": "경기 고양",
-      "location": "킨텍스 제1전시장 1층 로비",
-      "address": "경기 고양시 일산서구 킨텍스로 217-60, 킨텍스 제1전시장 1층 (5A 출입구 인근)",
-      "hours": "",
-      "description": "킨텍스를 찾는 전시 관람객이 즐겨 들르는 아트샵입니다. 명화 액자와 우산, 에코백, 문구 등 다양한 아트굿즈를 만나 보실 수 있습니다.",
-      "images": [
-        "/assets/img/store-kintex1-1.jpg",
-        "/assets/img/store-kintex1-2.jpg",
-        "/assets/img/store-kintex1-3.jpg"
-      ],
-      "map": "https://map.naver.com/p/search/킨텍스%20제1전시장"
-    },
-    {
       "name": "아트샵 오라 김해공항점",
       "type": "아트샵 · K굿즈",
       "region": "부산",
