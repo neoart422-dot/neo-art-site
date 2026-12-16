@@ -44,8 +44,32 @@
     }
   ],
   "installs_title": "공간에 어울리는 명화를 걸어 드립니다",
-  "installs_lead": "기업 로비와 라운지, 접견실, 카페까지 공간의 쓰임과 분위기를 살펴 작품과 크기를 고르고, 설치까지 직접 마무리합니다.",
+  "installs_lead": "기업 로비와 라운지, 접견실, 카페, 교회까지 공간의 쓰임과 분위기를 살펴 작품과 크기를 고르고, 설치까지 직접 마무리합니다. 벽 크기에 맞춘 주문 제작도 가능합니다.",
   "installs": [
+    {
+      "image": "/assets/img/install-church-lastsupper.jpg",
+      "caption": "서울 독산동 교회 식당 · 〈최후의 만찬〉 180×93cm 주문 제작"
+    },
+    {
+      "image": "/assets/img/install-church-footwashing-cafe.jpg",
+      "caption": "서울 독산동 교회 카페 · 〈세족식〉 110×76cm 주문 제작"
+    },
+    {
+      "image": "/assets/img/install-church-footwashing-lobby.jpg",
+      "caption": "부천 교회 로비 · 〈세족식〉"
+    },
+    {
+      "image": "/assets/img/install-church-shepherd.jpg",
+      "caption": "부천 교회 카페 · 〈선한 목자〉"
+    },
+    {
+      "image": "/assets/img/install-church-knocking.jpg",
+      "caption": "부천 교회 복도 · 〈문 두드리는 예수〉"
+    },
+    {
+      "image": "/assets/img/install-church-prodigal.jpg",
+      "caption": "부천 교회 복도 · 렘브란트 〈탕자의 귀향〉"
+    },
     {
       "image": "/assets/img/install-6.jpg",
       "caption": "카페 · 클림트 〈아델레 블로흐바우어의 초상 I〉"
